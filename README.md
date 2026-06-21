@@ -98,6 +98,10 @@ Calculates overall profit margin percentage.
 * Tracked overall sales and profit performance.
 * Analyzed customer purchasing patterns.
 
+## Dashboard Preview
+
+![Dashboard](dashboard.png)
+
 ## Project Outcome
 
 This project demonstrates practical skills in:
